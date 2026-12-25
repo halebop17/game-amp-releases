@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Game Amp</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 02:08:24 +0700</pubDate>
+            <sparkle:version>1.0</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first release of Game Amp, a player for video game music on the Mac.
+
+- Plays VGM, NSF, SPC, GBS, HES, PSF and more, from single files, folders and zips.
+- A library that lists your soundtracks by game, system and composer.
+- Two looks: Toy box and Chip pets.
+- Mute and solo every voice of the sound chip, and drag it into your DAW as a WAV.
+- Record takes, cut samples with a loop, and export MIDI.
+
+Playing music is free, with no time limit. The tools are free to try for 7 days, then $6.99, once.
+
+Needs macOS 13 or later, on Apple silicon or Intel. More at [monokern.app/game-amp](https://monokern.app/game-amp).
+]]></description>
+            <enclosure url="https://github.com/halebop17/game-amp-releases/releases/download/v1.0/Game-Amp-1.0.dmg" length="9808091" type="application/octet-stream" sparkle:edSignature="bcWbYzrU5yBSSpbsTJ0pja8uDXl13m4S/ZZpq7IMrJHB45Meg6uGKmiT4xmC5Yk9fY6SXbMd/2cQJ+ALU9KHCA=="/>
+        </item>
+    </channel>
+</rss>
